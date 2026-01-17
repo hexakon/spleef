@@ -1,5 +1,3 @@
-# if this game is NOT the active game, do not do anything
-execute unless score game.id GLOBAL = id spleef.config run return -1
 execute unless score ?state spleef.game matches -2147483648..2147483647 run function spleef:load
 
 # Pre tick: Check for new & rejoining players and update their states

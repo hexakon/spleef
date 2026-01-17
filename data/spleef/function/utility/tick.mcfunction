@@ -15,3 +15,5 @@ effect give @a[tag=!admin] night_vision infinite 0 true
 effect give @a[tag=!admin] resistance infinite 4 true
 
 execute positioned 50032 10 32 as @e[type=arrow,distance=..100,nbt={inGround:1b}] at @s run function spleef:utility/as_arrow
+
+# TODO: add splegg behavior

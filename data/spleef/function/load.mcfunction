@@ -12,10 +12,6 @@ scoreboard objectives add GLOBAL.time_alive minecraft.custom:minecraft.time_sinc
 scoreboard players set 20 GLOBAL 20
 scoreboard players set 60 GLOBAL 60
 
-# unique game id
-## !!!EDIT BELOW!!! MUST BE UNIQUE FROM ALL OTHER GAMES IN THE SAME TOURNAMENT!
-scoreboard players set id spleef.config 5
-
 # gamestate (DO NOT change init and lobby)
 scoreboard players set state.init spleef.config -1
 scoreboard players set state.lobby spleef.config 0
